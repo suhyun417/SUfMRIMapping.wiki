@@ -1,3 +1,14 @@
+* saveMovieDataBOLD_movie123_subsessions.m
+  * Modified from "saveMovieDataBOLD_indMov.m" 
+  * Save new time series for movie 123 for Art and Ava, by excluding some later sessions that show some dropout due to MION accumulation
+  * Previous file including all the sessions for all the movies are named now "Art_movieTS_fMRI_indMov_all.mat"
+* saveMovieDataBOLD_indMov.m
+* computeCorrMap_AllCells_FPAreaSummary.m
+  * Load all the corr maps for 368 cells from cortical face patches and compute 1) maximum of absolute correlation across cells in each area and 2) average map across cells in each area
+  * Save the results and merged maps in "/procdata/parksh/_macaque/CorrMap_SU_corticalFPMerged.mat"
+* saveAreaSummaryCorrMaps_Surface.m
+
+
 - genCritCorr1ValidVoxMap_pcaresAllCells.m
 	• Make a map that shows the valid voxels that are used for clustering based on pca-red correlation maps with all cells ("doClusteringCorrMap_pcares_multipleSubjects_multiplePatches.m")
 	• To check which voxels survived though the criterion of "any voxel that has greater than 0.3 correlation with at least 5% of the entire population (n=356)
